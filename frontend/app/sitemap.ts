@@ -26,6 +26,7 @@ const MARKETING_PATHS = [
  * and invalid folder names like "arun-shilpa copy").
  */
 const INVITE_PATHS = [
+  "/sayooj-kiran",
   "/vasudevan-athira",
   "/vasudevan-athira-2",
   "/shreerag-revathi",

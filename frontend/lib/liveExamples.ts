@@ -1,6 +1,12 @@
 /** Consented demo / showcase invitations — wedding invites only. */
 export const LIVE_EXAMPLES = [
   {
+    href: "/sayooj-kiran",
+    name: "Sayooj & Kiran",
+    place: "Kalanad · Kasaragod",
+    image: "/sayooj/web/01-hero.jpg",
+  },
+  {
     href: "/vasudevan-athira",
     name: "Vasudevan & Athira",
     place: "Chalissery · Palakkad",
